@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clare"
+version = "0.1.0"
+description = "Label-free reliability scores (CLARE, semantic entropy, CLARE+SE) for medical visual question answering"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0"]
+
+[project.optional-dependencies]
+models = ["torch>=2.1", "transformers>=4.50", "accelerate>=0.30", "sentence-transformers>=3.0", "pillow>=10.0"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["clare"]

@@ -1,0 +1,11 @@
+# Scores and evaluation only (score.py with --meaning-classes or MCQ, evaluate.py, tests)
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+
+# Sampling, claim extraction, Open-answer meaning classes, LLM judge (GPU recommended)
+torch>=2.1
+transformers>=4.50
+accelerate>=0.30
+sentence-transformers>=3.0
+pillow>=10.0
